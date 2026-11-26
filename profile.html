@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профіль користувача</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Shop<span>Market</span></div>
+      <div class="header-actions">
+        <a class="btn btn-outline" href="index.html">Магазин</a>
+        <button class="btn btn-outline" id="logoutBtn">Вийти</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="profile-card">
+    <h2>Мій профіль</h2>
+    <div id="msgBox"></div>
+    <div id="completeNotice" style="display:none" class="msg success">
+      Будь ласка, заповніть профіль, щоб продовжити.
+    </div>
+    <form id="profileForm">
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" disabled>
+      </div>
+      <div class="form-group">
+        <label>Ім'я / Назва</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="form-group">
+        <label>Роль</label>
+        <input type="text" id="role" disabled>
+      </div>
+      <button type="submit" class="btn btn-primary">Зберегти</button>
+      <a id="adminLink" class="btn btn-outline" style="display:none; margin-left:8px" href="admin.html">Адмінка</a>
+    </form>
+  </div>
+
+  <script src="js/supabase.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
